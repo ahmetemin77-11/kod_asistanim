@@ -1,4 +1,6 @@
 sayi1=int(input("Birinci sayıyı giriniz:"))
 sayi2=int(input(" İkinci sayıyı giriniz:"))
-büyük= sayi1 >= sayi2
-print(f"En büyük sayı {sayi1} ise ekrana yaz değilse {sayi2} yaz: ")
+if sayi1>=sayi2:
+    print(f"Büyük sayi : {sayi1}")
+else:
+    print(f"Büyük sayi : {sayi2}")
